@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hồ sơ cá nhân - Khánh Đạt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <header class="site-header">
+        <h1>Khánh Đạt</h1>
+        <p>Sinh viên yêu thích công nghệ và lập trình web</p>
+        <nav class="main-nav" aria-label="Điều hướng chính">
+            <ul>
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#skills">Kỹ năng</a></li>
+                <li><a href="#projects">Dự án</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section id="about" class="about-section">
+            <h2>Giới thiệu bản thân</h2>
+            <p>Xin chào! Mình là Khánh Đạt. Mình đang học lập trình web
+                và tìm hiểu cách xây dựng website bằng HTML, CSS và JavaScript.</p>
+            <p>Mục tiêu của mình là trở thành lập trình viên web và xây dựng
+                những sản phẩm hữu ích cho người dùng.</p>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <h2>Kỹ năng</h2>
+            <ul class="skills-list">
+                <li>HTML cơ bản</li>
+                <li>Git và GitHub</li>
+                <li>Sử dụng Visual Studio Code</li>
+                <li>Đang học CSS và JavaScript</li>
+            </ul>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h2>Dự án cá nhân</h2>
+            <article class="project-item">
+                <h3>Git Boss Khanh</h3>
+                <p>Dự án thực hành quản lý nhánh, Pull Request,
+                    xử lý Merge Conflict và Git Revert.</p>
+                <a href="https://github.com/khanhdat1/git-boss-khanh">Xem dự án Git Boss trên GitHub</a>
+            </article>
+            <article class="project-item">
+                <h3>Website hồ sơ cá nhân</h3>
+                <p>Trang giới thiệu bản thân được xây dựng bằng HTML thuần.</p>
+            </article>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Liên hệ</h2>
+            <p>GitHub: <a href="https://github.com/khanhdat1">khanhdat1</a></p>
+            <h3>Gửi lời nhắn</h3>
+            <p id="form-note">Biểu mẫu minh họa, chưa kết nối hệ thống gửi tin nhắn.</p>
+            <form class="contact-form" action="#contact" method="get" aria-describedby="form-note">
+                <p>
+                    <label for="name">Họ và tên:</label><br>
+                    <input type="text" id="name" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" required>
+                </p>
+                <p>
+                    <label for="message">Nội dung:</label><br>
+                    <textarea id="message" rows="5" cols="30" required></textarea>
+                </p>
+                <button type="submit">Gửi lời nhắn (thử nghiệm)</button>
+                <button type="reset">Nhập lại</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Khánh Đạt. Hồ sơ cá nhân.</p>
+        <a href="#top" id="back-to-top">Về đầu trang</a>
+    </footer>
+</body>
+</html>
